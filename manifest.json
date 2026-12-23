@@ -1,29 +1,24 @@
 {
-  "name": "Elite Formula - Football Probability Calculator",
+  "name": "Elite Formula",
   "short_name": "Elite Formula",
-  "start_url": "/",
+  "description": "Football probability statistics and education. Run the locked Poisson formula for full-time probabilities, bands, value and circulating confidence.",
+  "id": "/elite-formula/",
+  "start_url": "/elite-formula/",
+  "scope": "/elite-formula/",
   "display": "standalone",
-  "background_color": "#06120c",
-  "theme_color": "#06120c",
-  "description": "Football probability statistics and education tool. Analysis only, no scoreline is guaranteed.",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#0a1f14",
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "type": "image/png"
     }
   ]
 }
