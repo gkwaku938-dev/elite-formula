@@ -1,24 +1,28 @@
 {
   "name": "Elite Formula",
   "short_name": "Elite Formula",
-  "description": "Football probability statistics and education. Run the locked Poisson formula for full-time probabilities, bands, value and circulating confidence.",
-  "id": "/elite-formula/",
+  "description": "Football probability statistics and education. Run the locked Poisson formula for full-time probabilities, bands, value and circle.",
   "start_url": "/elite-formula/",
   "scope": "/elite-formula/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#000000",
-  "theme_color": "#0a1f14",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["sports", "entertainment"],
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
